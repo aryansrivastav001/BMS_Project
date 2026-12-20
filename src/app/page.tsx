@@ -1,4 +1,13 @@
 import Image from "next/image";
+import type { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "BMS School | Best English Medium School in Bansi",
+  description: "Discover BMS School in Bansi, offering quality education, experienced teacher and a supportive learning envirment for student",
+};
+
+
 
 export default function Home() {
   return (
@@ -7,18 +16,22 @@ export default function Home() {
       <div className="container">
         <div className="grid md:grid-cols-2 gap-10 items-center">
           <div>
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 mb-3 text-xs md:text-sm font-medium tracking-wide text-sky-200 bg-sky-900/50 border border-sky-400/30 rounded-full fade-in-up shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+              Excellence in Education & Character
+            </span>
             <h1 className="text-3xl lg:text-5xl font-bold fade-in-up">Welcome to BMS School</h1>
             <h1 className="text-2xl lg:text-2xl fade-in-up">Shaping Bright Minds for a Better Tomorrow</h1>
             <p className="mt-4 fade-in-up">Located in [Sample City, India] — accessible and student-friendly campus.</p>
           </div>
           <div className="h-64 flex items-center justify-center fade-in-up">
-             <img src="/images/Group 47.png" className="max-w-full max-h-full object-contain" alt="Welcome to BMS School" />
+             <img src="/images/Group 47.png" alt="Students learning at BMS School Bansi" className="max-w-full max-h-full object-contain" />
           </div>
         </div>
       </div>
     </div>
     {/* about section */}{" "}
-    <section className="mt-8">
+    <section className="mt-8 container mx-auto px-4 bg-gray-100 py-16 rounded-2xl">
       <div className="container">
         <div className="grid lg:grid-cols-2 items-center gap-2">
            <div><h1 className="text-3xl font-bold fade-in-up">Who We Are</h1>
@@ -30,14 +43,14 @@ export default function Home() {
                </div>
            <div  className="flex items-center justify-center fade-in-up">
             {/*second img*/}
-            <img src="/images/about3men.png" className="w-full h-auto max-h-[400px] object-contain block" alt="Who We Are" /></div>
+            <img src="/images/about3men.png" alt="Students at BMS School Bansi" className="w-full h-auto max-h-[400px] object-contain block" /></div>
         </div>
       </div>
     </section>
     {/* services section */}
     <section>
   <div className="fade-in-up">
-       <img src="/images/3men.png"className="fluid w-full h-full object-cover mt-8"/>
+       <img src="/images/3men.png" alt="Teachers and students at BMS School Bansi" className="fluid w-full h-full object-cover mt-8"/>
   </div>
     </section>
     <section>
@@ -61,7 +74,7 @@ export default function Home() {
               <div className="bg-white p-6 flex-1 flex items-center justify-center">
                 <Image
                   src="/images/sri.png" // अपनी इमेज का पाथ यहाँ बदलें
-                  alt="Card Image 1"
+                  alt="trophy received by BMS School"
                   width={100}
                   height={100}
                   className="mx-auto rounded-full"
@@ -132,7 +145,7 @@ export default function Home() {
     </section>
      <section className="mt-[60px] md:mt-[150px]">
   <div className="fade-in-up">
-       <img src="/images/ourstaff.png"className="fluid w-full h-full object-cover mt-8"/>
+       <img src="/images/ourstaff.png" alt="Staff and teachers at BMS School Bansi" className="fluid w-full h-full object-cover mt-8"/>
   </div>
   <div className="mt-[30px] flex flex-col items-center font-bold text-3xl text-[#354550] fade-in-up">
     <div className="w-fit">
@@ -154,7 +167,7 @@ export default function Home() {
         </div>
             </div>
     </section>
-         <section>
+         <section className="container mx-auto px-4 bg-gray-100 py-16 my-10 rounded-2xl">
           <div className="container">
                  <p className="fade-in-up pb-5">
                      At BMS School, we provide modern classrooms equipped with smart boards to make learning interactive and engaging. Our well‑stocked library offers a wide range of books and digital resources for curious minds. Science and computer labs are designed to give students hands‑on experience with experiments and technology. A spacious playground encourages sports, fitness, and teamwork among children. The school also features an art and music room where creativity finds its true expression. Safe and hygienic drinking water facilities are available throughout the campus. We maintain a dedicated medical room to ensure health and safety for all students. Transportation services are reliable and secure, connecting students from different parts of the city. The school cafeteria serves nutritious meals to promote healthy eating habits. With these facilities, BMS School ensures a balanced environment where academics, activities, and well‑being go hand in hand.

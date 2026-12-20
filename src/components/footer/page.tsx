@@ -38,7 +38,7 @@ const Footer = () => {
           <div className="fade-in-up">
             <h2 className="text-xl font-bold mb-4 border-b-2 border-[#4885AF] w-fit">Get In Touch</h2>
             <div className="space-y-3 text-gray-300">
-              <p>📍 BMS School Campus, New Delhi, India</p>
+              <p>📍 BMS School in Bansi Siddharth Nagar</p>
               <p>📞 +91 98765 43210</p>
               <p>✉️ info@bmsschool.com</p>
             </div>
